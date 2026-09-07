@@ -1,0 +1,1 @@
+cmd='bash;/root/vFHE_op/vFHE_1115/vFHE/third_party/third_party/openssl-1.1.1w/config;--prefix=/root/vFHE_op/vFHE_1115/vFHE/third_party/emp-zk/openssl'
